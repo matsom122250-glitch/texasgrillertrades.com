@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://texasgrillertrades.com/member/harriet-hageman/</loc><lastmod>2029-04-29</lastmod></url>
+<url><loc>https://texasgrillertrades.com/member/thomas-h-kean-jr/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/member/grace-meng/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://texasgrillertrades.com/member/mark-messmer/</loc><lastmod>2026-12-16</lastmod></url>
 <url><loc>https://texasgrillertrades.com/member/a-mitchell-mcconnell-jr/</loc><lastmod>2026-12-15</lastmod></url>
@@ -28,7 +29,6 @@
 <url><loc>https://texasgrillertrades.com/member/ed-case/</loc><lastmod>2026-11-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/member/jennifer-mcclellan/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://texasgrillertrades.com/member/rafael-e-cruz/</loc><lastmod>2026-11-20</lastmod></url>
-<url><loc>https://texasgrillertrades.com/member/thomas-h-kean-jr/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://texasgrillertrades.com/member/michael-rulli/</loc><lastmod>2026-11-18</lastmod></url>
 <url><loc>https://texasgrillertrades.com/member/john-boozman/</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/member/steve-cohen/</loc><lastmod>2026-11-16</lastmod></url>
@@ -138,6 +138,7 @@
 <url><loc>https://texasgrillertrades.com/ticker/cci/</loc><lastmod>2026-11-23</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/cmcsa/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/dis/</loc><lastmod>2026-10-29</lastmod></url>
+<url><loc>https://texasgrillertrades.com/ticker/fis/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/gs/</loc><lastmod>2026-11-20</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/hon/</loc><lastmod>2026-10-02</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/intu/</loc><lastmod>2026-11-16</lastmod></url>
@@ -163,7 +164,6 @@
 <url><loc>https://texasgrillertrades.com/ticker/crwd/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/csx/</loc><lastmod>2026-09-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/ddog/</loc><lastmod>2026-12-14</lastmod></url>
-<url><loc>https://texasgrillertrades.com/ticker/fis/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/ge/</loc><lastmod>2026-10-01</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/intc/</loc><lastmod>2026-11-24</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/lh/</loc><lastmod>2026-09-09</lastmod></url>
@@ -217,6 +217,7 @@
 <url><loc>https://texasgrillertrades.com/ticker/sbux/</loc><lastmod>2026-09-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/sols/</loc><lastmod>2026-10-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/spym/</loc><lastmod>2026-10-21</lastmod></url>
+<url><loc>https://texasgrillertrades.com/ticker/syk/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tdg/</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tlh/</loc><lastmod>2026-11-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tsco/</loc><lastmod>2026-09-09</lastmod></url>
@@ -270,7 +271,6 @@
 <url><loc>https://texasgrillertrades.com/ticker/spcx/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/spgi/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/stx/</loc><lastmod>2026-11-24</lastmod></url>
-<url><loc>https://texasgrillertrades.com/ticker/syk/</loc><lastmod>2026-11-19</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tgt/</loc><lastmod>2026-12-03</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tjx/</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/vlto/</loc><lastmod>2026-12-15</lastmod></url>
@@ -281,6 +281,7 @@
 <url><loc>https://texasgrillertrades.com/ticker/adp/</loc><lastmod>2026-08-14</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/adsk/</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/aeis/</loc><lastmod>2026-12-15</lastmod></url>
+<url><loc>https://texasgrillertrades.com/ticker/akam/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/alc/</loc><lastmod>2026-09-01</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/all/</loc><lastmod>2026-09-02</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/ame/</loc><lastmod>2026-07-21</lastmod></url>
@@ -319,6 +320,7 @@
 <url><loc>https://texasgrillertrades.com/ticker/dvn/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/dxcm/</loc><lastmod>2026-05-10</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/erie/</loc><lastmod>2026-04-03</lastmod></url>
+<url><loc>https://texasgrillertrades.com/ticker/esab/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/fang/</loc><lastmod>2026-07-02</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/fisv/</loc><lastmod>2026-11-16</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/fitb/</loc><lastmod>2026-09-05</lastmod></url>
@@ -349,6 +351,7 @@
 <url><loc>https://texasgrillertrades.com/ticker/mos/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/mraaf/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/mtsi/</loc><lastmod>2026-11-10</lastmod></url>
+<url><loc>https://texasgrillertrades.com/ticker/mtz/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/ndaq/</loc><lastmod>2026-09-09</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/neo/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/nhi/</loc><lastmod>2026-12-15</lastmod></url>
@@ -400,7 +403,6 @@
 <url><loc>https://texasgrillertrades.com/ticker/agz/</loc><lastmod>2026-06-16</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/aig/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/ajg/</loc><lastmod>2026-07-21</lastmod></url>
-<url><loc>https://texasgrillertrades.com/ticker/akam/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/alb/</loc><lastmod>2026-06-16</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/algm/</loc><lastmod>2026-10-09</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/alks/</loc><lastmod>2026-09-04</lastmod></url>
@@ -486,7 +488,6 @@
 <url><loc>https://texasgrillertrades.com/ticker/eog/</loc><lastmod>2026-12-07</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/eqix/</loc><lastmod>2026-09-02</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/eqt/</loc><lastmod>2026-08-18</lastmod></url>
-<url><loc>https://texasgrillertrades.com/ticker/esab/</loc><lastmod>2026-08-18</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/eslt/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/ess/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/etor/</loc><lastmod>2026-05-22</lastmod></url>
@@ -590,7 +591,6 @@
 <url><loc>https://texasgrillertrades.com/ticker/msi/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/mt/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/mtx/</loc><lastmod>2026-09-04</lastmod></url>
-<url><loc>https://texasgrillertrades.com/ticker/mtz/</loc><lastmod>2026-09-12</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/nbis/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/nem/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/net/</loc><lastmod>2026-09-10</lastmod></url>
@@ -601,6 +601,7 @@
 <url><loc>https://texasgrillertrades.com/ticker/nsc/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/nue/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/nvr/</loc><lastmod>2026-04-01</lastmod></url>
+<url><loc>https://texasgrillertrades.com/ticker/nvt/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/nws/</loc><lastmod>2026-12-15</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/ogn/</loc><lastmod>2026-08-10</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/okta/</loc><lastmod>2026-12-15</lastmod></url>
@@ -671,6 +672,7 @@
 <url><loc>https://texasgrillertrades.com/ticker/ter/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/teva/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tko/</loc><lastmod>2026-11-09</lastmod></url>
+<url><loc>https://texasgrillertrades.com/ticker/tln/</loc><lastmod>2026-12-17</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tm/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tmus/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/ticker/tndm/</loc><lastmod>2026-10-09</lastmod></url>
@@ -707,10 +709,10 @@
 <url><loc>https://texasgrillertrades.com/ticker/zbh/</loc><lastmod>2026-07-21</lastmod></url>
 <url><loc>https://texasgrillertrades.com/members/</loc></url>
 <url><loc>https://texasgrillertrades.com/tickers/</loc></url>
-<url><loc>https://texasgrillertrades.com/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://texasgrillertrades.com/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://texasgrillertrades.com/about/</loc></url>
-<url><loc>https://texasgrillertrades.com/treasury-auctions/</loc><lastmod>2026-12-18</lastmod></url>
-<url><loc>https://texasgrillertrades.com/most-traded-stocks/</loc><lastmod>2026-12-18</lastmod></url>
+<url><loc>https://texasgrillertrades.com/treasury-auctions/</loc><lastmod>2026-12-19</lastmod></url>
+<url><loc>https://texasgrillertrades.com/most-traded-stocks/</loc><lastmod>2026-12-19</lastmod></url>
 <url><loc>https://texasgrillertrades.com/research/short-interest/</loc><lastmod>2026-10-12</lastmod></url>
 <url><loc>https://texasgrillertrades.com/research/spacex-share-pledge/</loc><lastmod>2026-10-19</lastmod></url>
 <url><loc>https://texasgrillertrades.com/research/</loc><lastmod>2026-10-19</lastmod></url>
