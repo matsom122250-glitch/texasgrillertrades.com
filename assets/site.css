@@ -14,14 +14,6 @@ main{padding:24px 16px 48px}h1{font-size:1.9rem;line-height:1.2;margin:.2em 0}h2
 th,td{padding:8px 10px;border-bottom:1px solid var(--line);text-align:left;white-space:nowrap}th{font-size:.8rem;color:var(--mut);text-transform:uppercase;letter-spacing:.03em}
 tr:last-child td{border-bottom:0}td.role{white-space:normal;min-width:160px}.num,.amt{font-variant-numeric:tabular-nums}.tk a{font-weight:700}
 .b{display:inline-block;border-radius:999px;padding:1px 9px;font-size:.8rem;font-weight:600;background:var(--line)}.b.buy{background:var(--buybg);color:var(--buy)}.b.sell{background:var(--sellbg);color:var(--sell)}
-.muted{color:var(--mut)}.late{color:var(--sell);font-weight:600}
-.signup{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px;margin:8px 0 24px}.signup h2{margin:0 0 4px}
-.signup-form,.watch-form{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.signup-form input[type=email],.watch-form input{flex:1 1 220px;min-width:0;padding:9px 11px;border:1px solid var(--line);border-radius:8px;font:inherit;background:var(--bg);color:var(--fg)}
-.signup-form button,.watch-form button,#acct button{padding:9px 14px;border-radius:8px;border:0;background:var(--acc);color:var(--bg);font:inherit;font-weight:600;cursor:pointer}#acct button[disabled]{opacity:.6}
-#acct button.link{background:none;color:var(--sell);padding:0 4px;font-weight:500;text-decoration:underline}.watch-list{padding-left:1.2rem}.watch-list li{margin:4px 0}
-.hp{position:absolute!important;left:-9999px;width:1px;height:1px;opacity:0}.fine{font-size:.85rem;color:var(--mut)}
-.ok{background:var(--buybg);color:var(--buy);padding:8px 12px;border-radius:8px}.err{background:var(--sellbg);color:var(--sell);padding:8px 12px;border-radius:8px}.signup-msg:empty{display:none}
-.xlinks{border-top:1px solid var(--line);margin-top:28px;padding-top:4px}.xlinks ul{padding-left:1.2rem}
 footer{border-top:1px solid var(--line);color:var(--mut);font-size:.85rem;padding:20px 0 40px}
 @media (max-width:600px){h1{font-size:1.5rem}}
 tr.soon td{background:var(--acc2)}.muted{color:var(--mut)}
