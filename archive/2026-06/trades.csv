@@ -1,0 +1,125 @@
+traded,disclosed,member,party,chamber,state,ticker,asset,type,amount,filing_url
+2026-06-25,2026-07-13,John Boozman,R,Senate,,FTGC,,Sale (Partial),"$1,001 - $15,000",
+2026-06-25,2026-07-13,John Boozman,R,Senate,,TPYP,,Sale (Partial),"$1,001 - $15,000",
+2026-06-25,2026-07-13,John Boozman,R,Senate,,PALL,,Purchase,"$1,001 - $15,000",
+2026-06-25,2026-07-13,John Boozman,R,Senate,,IGV,,Purchase,"$1,001 - $15,000",
+2026-06-25,2026-06-25,Michael Rulli,,House,OH06,GOOGL,Stock (GOOGL) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf
+2026-06-25,2026-06-25,Michael Rulli,,House,OH06,AAPL,Apple Inc. - Common Stock (AAPL) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf
+2026-06-25,2026-06-25,Michael Rulli,,House,OH06,MU,Stock (MU) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf
+2026-06-25,2026-06-25,Michael Rulli,,House,OH06,MSFT,Stock (MSFT) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035147.pdf
+2026-06-25,2026-07-08,Sheldon Whitehouse,D,Senate,,MU,,Purchase,"$1,001 - $15,000",
+2026-06-25,2026-07-08,Sheldon Whitehouse,D,Senate,,COHR,,Purchase,"$15,001 - $50,000",
+2026-06-25,2026-07-08,Sheldon Whitehouse,D,Senate,,CCI,,Sale (Full),"$1,001 - $15,000",
+2026-06-24,2026-07-21,Alan Armstrong,R,Senate,,WMB,,Sale (Partial),"$5,000,001 - $25,000,000",
+2026-06-24,2026-07-08,Sheldon Whitehouse,D,Senate,,AAPL,,Sale (Partial),"$15,001 - $50,000",
+2026-06-23,2026-07-21,Jerry Moran,R,Senate,,BRK.B,,Purchase,"$15,001 - $50,000",
+2026-06-23,2026-07-21,Jerry Moran,R,Senate,,GOOG,,Purchase,"$1,001 - $15,000",
+2026-06-23,2026-12-22,Lucia Kay McBath,,House,GA07,GOOG,Alphabet Inc. - Class C Capital Stock (GOOG) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-23,2026-12-22,Lucia Kay McBath,,House,GA07,KLAC,KLA Corporation - Common Stock (KLAC) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-23,2026-12-22,Lucia Kay McBath,,House,GA07,MRVL,"Marvell Technology, Inc. - Common Stock (MRVL) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-23,2026-12-22,Lucia Kay McBath,,House,GA07,MRVL,"Marvell Technology, Inc. - Common Stock (MRVL) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-23,2026-12-22,Lucia Kay McBath,,House,GA07,META,"Meta Platforms, Inc. - Class A Common Stock (META) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-23,2026-12-22,Lucia Kay McBath,,House,GA07,PFE,"Pfizer, Inc. Common Stock (PFE) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-23,2026-12-22,Lucia Kay McBath,,House,GA07,SNPS,"Synopsys, Inc. - Common Stock (SNPS) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-07-21,Alan Armstrong,R,Senate,,WMB,,Sale (Full),"$250,001 - $500,000",
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,GOOG,Alphabet Inc. - Class C Capital Stock (GOOG) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,CRS,Carpenter Technology Corporation Common Stock (CRS) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,CLS,"Celestica, Inc. Common Stock (CLS) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,COIN,"Coinbase Global, Inc. - Class A Common Stock (COIN) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,CCK,"Crown Holdings, Inc. (CCK) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,DASH,"DoorDash, Inc. - Common Stock (DASH) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,FN,Fabrinet Ordinary Shares (FN) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,HCA,"HCA Healthcare, Inc. Common Stock (HCA) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,HEI.A,Heico Corporation Common Stock (HEI.A) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,IBM,International Business Machines Corporation Common Stock (IBM) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,KBR,"KBR, Inc. Common Stock (KBR) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,MTSI,"MACOM Technology Solutions Holdings, Inc. - Common Stock (MTSI) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,MRVL,"Marvell Technology, Inc. - Common Stock (MRVL) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,META,"Meta Platforms, Inc. - Class A Common Stock (META) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,MSFT,Microsoft Corporation - Common Stock (MSFT) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,NFLX,"Netflix, Inc. - Common Stock (NFLX) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,NXT,Nextpower Inc. - Common Stock (NXT) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,PANW,"Palo Alto Networks, Inc. - Common Stock (PANW) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,PPL,PPL Corporation Common Stock (PPL) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,ROL,"Rollins, Inc. Common Stock (ROL) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,SHW,Sherwin-Williams Company (SHW) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,SNPS,"Synopsys, Inc. - Common Stock (SNPS) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-22,2026-12-22,Lucia Kay McBath,,House,GA07,WAB,Westinghouse Air Brake Technologies Corporation Common Stock (WAB) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-17,2026-07-13,John Boozman,R,Senate,,IEF,,Sale (Partial),"$1,001 - $15,000",
+2026-06-16,2026-06-17,Matthew Robert Van Epps,,House,TN07,GOOGL,Stock (GOOGL) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf
+2026-06-16,2026-06-17,Matthew Robert Van Epps,,House,TN07,AAPL,Apple Inc. - Common Stock (AAPL) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf
+2026-06-16,2026-06-17,Matthew Robert Van Epps,,House,TN07,XOM,Stock (XOM) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf
+2026-06-16,2026-06-17,Matthew Robert Van Epps,,House,TN07,GE,GE Aero pace Common Stock (GE) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf
+2026-06-16,2026-06-17,Matthew Robert Van Epps,,House,TN07,IBM,Corporation Common Stock (IBM) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf
+2026-06-16,2026-06-17,Matthew Robert Van Epps,,House,TN07,META,Common Stock (META) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf
+2026-06-16,2026-06-17,Matthew Robert Van Epps,,House,TN07,MSFT,Stock (MSFT) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf
+2026-06-16,2026-06-17,Matthew Robert Van Epps,,House,TN07,LUV,Common Stock (LUV) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034807.pdf
+2026-06-15,2026-06-30,David J. Taylor,,House,OH02,IBP,Common Stock (IBP) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034897.pdf
+2026-06-12,2026-07-13,John Boozman,R,Senate,,ATO,,Sale (Full),"$1,001 - $15,000",
+2026-06-12,2026-12-22,Lucia Kay McBath,,House,GA07,WELL,Welltower Inc. Common Stock (WELL) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,ACN,Accenture plc Class A Ordinary Shares (ACN) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,GOOG,Alphabet Inc. - Class C Capital Stock (GOOG) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,AXP,American Express Company Common Stock (AXP) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,AMAT,"Applied Materials, Inc. - Common Stock (AMAT) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,AVGO,Broadcom Inc. - Common Stock (AVGO) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,CAH,"Cardinal Health, Inc. Common Stock (CAH) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,CAT,"Caterpillar, Inc. Common Stock (CAT) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,CF,"CF Industries Holdings, Inc. Common Stock (CF) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,CVX,Chevron Corporation Common Stock (CVX) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,COHR,Coherent Corp. Common Stock (COHR) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,CPAY,"Corpay, Inc. Common Stock (CPAY) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,CRWD,"CrowdStrike Holdings, Inc. - Class A Common Stock (CRWD) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,CVBF,CVB Financial Corporation - Common Stock (CVBF) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,EXPE,"Expedia Group, Inc. - Common Stock (EXPE) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,FSLR,"First Solar, Inc. - Common Stock (FSLR) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,HPE,Hewlett Packard Enterprise Company Common Stock (HPE) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,HLT,Hilton Worldwide Holdings Inc. - Common Stock (HLT) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,HD,"Home Depot, Inc. (HD) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,JPM,JP Morgan Chase & Co. Common Stock (JPM) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,KXIAY,KIOXIA HLDGS CORP U/ADR (KXIAY) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,MRVL,"Marvell Technology, Inc. - Common Stock (MRVL) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,MDLN,Medline Inc. - Class A common stock (MDLN) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,PCG,Pacific Gas & Electric Co. Common Stock (PCG) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,PH,Parker-Hannifin Corporation Common Stock (PH) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,PNC,"PNC Financial Services Group, Inc. (PNC) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,ROL,"Rollins, Inc. Common Stock (ROL) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,TRV,"The Travelers Companies, Inc. Common Stock (TRV) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,VSXY,Victorias Secret & Co. Common Stock (VSXY) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,WELL,Welltower Inc. Common Stock (WELL) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,WERN,"Werner Enterprises, Inc. - Common Stock (WERN) [ST]",Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-12-22,Lucia Kay McBath,,House,GA07,WDC,Western Digital Corporation - Common Stock (WDC) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-09,2026-07-16,Tommy Tuberville,R,Senate,,WAB,,Sale (Full),"$1,001 - $15,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,TSCO,,Sale (Full),"$1,001 - $15,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,PG,,Sale (Full),"$15,001 - $50,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,PFE,,Sale (Full),"$15,001 - $50,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,LMT,,Sale (Full),"$15,001 - $50,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,DUK,,Sale (Full),"$15,001 - $50,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,CSX,,Sale (Full),"$15,001 - $50,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,AWK,,Sale (Full),"$15,001 - $50,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,NEE,,Sale (Full),"$15,001 - $50,000",
+2026-06-08,2026-07-16,Tommy Tuberville,R,Senate,,MA,,Sale (Full),"$15,001 - $50,000",
+2026-06-05,2026-06-11,David J. Taylor,,House,OH02,GOOGL,Stock (GOOGL) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf
+2026-06-05,2026-06-11,David J. Taylor,,House,OH02,AEP,Inc. (AEP) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf
+2026-06-05,2026-06-11,David J. Taylor,,House,OH02,AMGN,Amgen Inc. - Common Stock (AMGN) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf
+2026-06-05,2026-06-11,David J. Taylor,,House,OH02,T,AT&T Inc. (T) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf
+2026-06-05,2026-06-11,David J. Taylor,,House,OH02,KR,Kroger Company (KR) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf
+2026-06-05,2026-06-11,David J. Taylor,,House,OH02,LRCX,Stock (LRCX) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034780.pdf
+2026-06-05,2026-11-10,Gilbert Cisneros,,House,CA31,STRC,2000164032 Strategy Inc - Variable Rate Series A Perpetual Stretch Preferred Stock (STRC) [ST],Purchase,"$15,001 - $50,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035788.pdf
+2026-06-05,2026-06-07,James E. Banks,R,Senate,,PTON,,Sale (Full),"$1,001 - $15,000",
+2026-06-04,2026-07-13,John Boozman,R,Senate,,BSX,,Sale (Partial),"$1,001 - $15,000",
+2026-06-04,2026-07-13,John Boozman,R,Senate,,UNH,,Purchase,"$1,001 - $15,000",
+2026-06-04,2026-07-01,Maria Elvira Salazar,,House,FL27,BEP,Limited Partner hip Unit (BEP) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034928.pdf
+2026-06-04,2026-07-01,Maria Elvira Salazar,,House,FL27,UNH,Common Stock (UNH) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034928.pdf
+2026-06-03,2026-07-01,Maria Elvira Salazar,,House,FL27,BEP,Limited Partner hip Unit (BEP) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034928.pdf
+2026-06-02,2026-12-22,Lucia Kay McBath,,House,GA07,GOOGL,Alphabet Inc. - Class A Common Stock (GOOGL) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-02,2026-12-22,Lucia Kay McBath,,House,GA07,AXP,American Express Company Common Stock (AXP) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035402.pdf
+2026-06-02,2026-07-01,Maria Elvira Salazar,,House,FL27,BEP,Limited Partner hip Unit (BEP) [ST],Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20034928.pdf
+2026-06-01,2026-06-30,"A. Mitchell McConnell, Jr.",R,Senate,,WFC,,Purchase,"$1,001 - $15,000",
+2026-06-01,2026-11-23,Harriet Hageman,,House,WY00,AME,"SP AMETEK, Inc. (AME) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf
+2026-06-01,2026-11-23,Harriet Hageman,,House,WY00,BA,SP Boeing Company (BA) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf
+2026-06-01,2026-11-23,Harriet Hageman,,House,WY00,DG,Stock (DG) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf
+2026-06-01,2026-11-23,Harriet Hageman,,House,WY00,GNRC,Stock (GNRC) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf
+2026-06-01,2026-11-23,Harriet Hageman,,House,WY00,XYL,SP Xylem Inc. Common Stock New (XYL) [ST],Sale,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf
+2026-06-01,2026-11-23,Harriet Hageman,,House,WY00,DG,Dollar General Corporation Common Stock (DG) [ST],Sale,"$15,001 - $50,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf
+2026-06-01,2026-11-23,Harriet Hageman,,House,WY00,EME,"EMCOR Group, Inc. Common Stock (EME) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf
+2026-06-01,2026-11-23,Harriet Hageman,,House,WY00,R,"Ryder System, Inc. Common Stock (R) [ST]",Purchase,"$1,001 - $15,000",https://disclosures-clerk.house.gov/public_disc/ptr-pdfs/2026/20035776.pdf
